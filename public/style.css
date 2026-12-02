@@ -73,3 +73,23 @@ footer svg {
     width: 20px;
     height: 20px;
 }
+.bg-orange {
+    background: var(--burnt-orange);
+}
+.p-small {
+    padding: 2px 4px;
+}
+.text-white {
+    color: #fff;
+}
+
+.active {
+    text-decoration: underline;
+    color: var(--burnt-orange);
+}
+.width-50 {
+    width: 187.5px;
+}
+.height-50 {
+    height: 200;
+}
