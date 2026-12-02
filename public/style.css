@@ -58,7 +58,7 @@ section {
 footer {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
+    gap: 2rem;
     padding-top: 1.5rem;
 }
 
@@ -92,4 +92,21 @@ footer svg {
 }
 .height-50 {
     height: 200;
+}
+.profile-image {
+    float: left;
+    width: 150px;
+    margin: 0 1.5rem 1rem 0;
+}
+
+.profile-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+section::after {
+    content: "";
+    display: block;
+    clear: both;
 }
