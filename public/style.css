@@ -82,6 +82,9 @@ footer svg {
 .text-white {
     color: #fff;
 }
+.padding-left {
+    padding-left: 12px;
+}
 
 .active {
     text-decoration: underline;
